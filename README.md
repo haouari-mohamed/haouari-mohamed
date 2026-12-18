@@ -60,15 +60,11 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=haouari-mohamed&radius=16&theme=react&area=true&order=5&hide_border=true&bg_color=0D1117&color=8B7CF6&line=EC4899&point=ffffff" alt="activity-graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=haouari-mohamed&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph" />
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haouari-mohamed/haouari-mohamed/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haouari-mohamed/haouari-mohamed/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/haouari-mohamed/haouari-mohamed/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
 </p>
 
 <!-- Footer -->
